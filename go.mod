@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.5
 	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.31
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.0
-	github.com/aws/smithy-go v1.28.11
+	github.com/aws/smithy-go v1.28.12
 	github.com/spf13/afero v1.15.0
 	github.com/stretchr/testify v1.12.1
 )
