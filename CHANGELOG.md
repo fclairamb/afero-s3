@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.5.2](https://github.com/fclairamb/afero-s3/compare/v0.5.1...v0.5.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#1055](https://github.com/fclairamb/afero-s3/issues/1055)) ([189c531](https://github.com/fclairamb/afero-s3/commit/189c5311e3d999fd269bae6e1938c8d5e874e833))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1057](https://github.com/fclairamb/afero-s3/issues/1057)) ([18504d1](https://github.com/fclairamb/afero-s3/commit/18504d112f9f58caba73768605a3792d98673f0c))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1058](https://github.com/fclairamb/afero-s3/issues/1058)) ([be7cdeb](https://github.com/fclairamb/afero-s3/commit/be7cdeba3fdc3d78bbbebb36269720c4f98bb49d))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1059](https://github.com/fclairamb/afero-s3/issues/1059)) ([937cc98](https://github.com/fclairamb/afero-s3/commit/937cc9851494c03ac04ab897a1540bfc9db9655d))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1063](https://github.com/fclairamb/afero-s3/issues/1063)) ([a670bf1](https://github.com/fclairamb/afero-s3/commit/a670bf193a04c511b7e95435614016dc199f939c))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1065](https://github.com/fclairamb/afero-s3/issues/1065)) ([d41987f](https://github.com/fclairamb/afero-s3/commit/d41987f6367086c68a02e195b0fbf8ae9fa9654c))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1066](https://github.com/fclairamb/afero-s3/issues/1066)) ([e837326](https://github.com/fclairamb/afero-s3/commit/e837326430dddb12f37cde3e251192896c281bfe))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1068](https://github.com/fclairamb/afero-s3/issues/1068)) ([b0129bb](https://github.com/fclairamb/afero-s3/commit/b0129bbfe7def6186fb2394f40d7d5799336efb0))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1069](https://github.com/fclairamb/afero-s3/issues/1069)) ([a190a10](https://github.com/fclairamb/afero-s3/commit/a190a101a9d0a10aa9c9b8a1113129c893e10ae2))
+* **deps:** update aws-sdk-go-v2 monorepo ([#1071](https://github.com/fclairamb/afero-s3/issues/1071)) ([47e0e6d](https://github.com/fclairamb/afero-s3/commit/47e0e6d766c1b63e662e81e7f08d53df4c2b4736))
+* **deps:** update module github.com/aws/smithy-go to v1.28.10 ([#1062](https://github.com/fclairamb/afero-s3/issues/1062)) ([01be5bb](https://github.com/fclairamb/afero-s3/commit/01be5bb54641debc39b49e1e41416b415005def5))
+* **deps:** update module github.com/aws/smithy-go to v1.28.11 ([#1064](https://github.com/fclairamb/afero-s3/issues/1064)) ([7244edd](https://github.com/fclairamb/afero-s3/commit/7244edd18686c424888c7310d2110f8d4339c4fb))
+* **deps:** update module github.com/aws/smithy-go to v1.28.12 ([#1067](https://github.com/fclairamb/afero-s3/issues/1067)) ([82d965b](https://github.com/fclairamb/afero-s3/commit/82d965bab5d486f29d2500d6d34dc79f5a02bab4))
+* **deps:** update module github.com/aws/smithy-go to v1.28.13 ([#1070](https://github.com/fclairamb/afero-s3/issues/1070)) ([7569dcf](https://github.com/fclairamb/afero-s3/commit/7569dcff98c9a14414b5f84cbca5ccea1c5cf5c2))
+* **deps:** update module github.com/spf13/afero to v1.16.1 ([#1072](https://github.com/fclairamb/afero-s3/issues/1072)) ([ad8b43e](https://github.com/fclairamb/afero-s3/commit/ad8b43ee855a074aed4d4e9aa924ae01bf8a97b3))
+
 ## [0.5.1](https://github.com/fclairamb/afero-s3/compare/v0.5.0...v0.5.1) (2026-11-15)
 
 
