@@ -164,6 +164,8 @@ github.com/aws/aws-sdk-go-v2/config v1.33.24 h1:MUbmPfgy01NrN+HS37o9iIkDw3j3E5QR
 github.com/aws/aws-sdk-go-v2/config v1.33.24/go.mod h1:myVUWoiDQr3tZmTHhN9qiALVM8QW2LF3qhobW5D7VRo=
 github.com/aws/aws-sdk-go-v2/config v1.33.25 h1:dcb1dA3N4ACXRxSIDKNSqplFMwy8wCf+CMLc3UIzxOc=
 github.com/aws/aws-sdk-go-v2/config v1.33.25/go.mod h1:r53NM09IWscZ+6CiR0VHDYdSKazgyEQFqeUONVdD3ok=
+github.com/aws/aws-sdk-go-v2/config v1.33.26 h1:RfJAT6wELFAAXJbFXvusmGxePPBfpnuxnCNvBo5mzB8=
+github.com/aws/aws-sdk-go-v2/config v1.33.26/go.mod h1:r53NM09IWscZ+6CiR0VHDYdSKazgyEQFqeUONVdD3ok=
 github.com/aws/aws-sdk-go-v2/credentials v1.19.26 h1:Si8kk1kyJnuJWCEgiwpBtTdtgSdR7i611596NnC0YIQ=
 github.com/aws/aws-sdk-go-v2/credentials v1.19.26/go.mod h1:lBckz+W9SAdNtSDw3pYgQUJDJFcBBWry0GSzw+bK0TY=
 github.com/aws/aws-sdk-go-v2/credentials v1.19.27 h1:cFksKkdaBGGmpe6XJpvrxFNWkbXY5/gwFqZNB2O9WCM=
@@ -400,6 +402,8 @@ github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.32 h1:Yd1oYaBAv3erV7f+pYaS
 github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.32/go.mod h1:l+elco9h+IAcwbK0hQ3DaYwamZrZe8txRslIuVzzOx4=
 github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.33 h1:+IJ4Ahmn9HvRyABsEDUEQVGY3Yb4yAIsxOLOgjqb9q0=
 github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.33/go.mod h1:Y70GJvgVySN8oZ9qIARuZbuCykrEE/AjFBPczH/IBxA=
+github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.34 h1:qQea7VMknNi+xZ9qQ/XeX2iYN6XMAjX5Gxqq24kezgQ=
+github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.34/go.mod h1:D8D0K+32jQyDQbMGrQJs2p061adPenJeO8Zwc2EXw1U=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.4.30 h1:xM/Is9cKMHa8Jj8zkvWhvrFkZsXJV9E+BB4g0HW0duQ=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.4.30/go.mod h1:WueJeNDZvK1fMYEWJIkcivBfEzUkTpBhzlrUKKY8EuA=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.4.31 h1:Z8F3hfCY33IGpJjFAnv0wvtv1FIKj1GHmRDEYqy64tw=
